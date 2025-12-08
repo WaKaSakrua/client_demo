@@ -7,7 +7,7 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:background="@android:color/black"
-    tools:context=".VideoPlayerActivity">
+    tools:context=".view.VideoPlayerActivity">
 
     <!-- 顶部标题栏 -->
     <LinearLayout
