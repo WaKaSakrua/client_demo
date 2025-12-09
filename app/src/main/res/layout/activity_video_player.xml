@@ -48,7 +48,8 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:background="@android:color/black">
+        android:background="@android:color/black"
+        android:transitionName="video_cover_${videoId}">
 
         <!-- 播放器占位 -->
         <TextView

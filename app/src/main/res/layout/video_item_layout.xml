@@ -26,7 +26,8 @@
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            tools:layout_height="150dp" />
+            tools:layout_height="150dp"
+            android:transitionName="video_cover_${position}"/>
 
         <!-- 用户信息行 -->
         <LinearLayout

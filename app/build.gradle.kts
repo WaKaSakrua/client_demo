@@ -6,6 +6,8 @@ android {
     namespace = "com.example.myapplication"
     compileSdk = 36  // 改为数字，不是release(36)
 
+
+
     defaultConfig {
         applicationId = "com.example.myapplication"
         minSdk = 24
@@ -15,6 +17,7 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
+
 
     buildTypes {
         release {
